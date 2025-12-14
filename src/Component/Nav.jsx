@@ -4,8 +4,18 @@ const Nav = () => {
   return (
     <div>
         <nav className='h-14 border-2 border-black w-screen flex flex-row justify-between'>
+            <div className='w-1/2 h-4xl border-2 border-red-600 flex flex-row gap-4 '>
+            <div>
+              😍
+            </div>
+            <div>
+            <a href="">Home</a>
+            <a href="">Featured</a>
+            <a href="">Products</a>
+            <a href="">New</a>
+            </div>
+            </div>
             <div className='w-20 h-4xl border-2 border-black'></div>
-            <div className='w-1/2 h-4xl border-2 border-b-cyan-500'></div>
         </nav>
     </div>
   )
